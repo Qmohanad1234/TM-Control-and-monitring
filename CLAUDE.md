@@ -11,10 +11,12 @@ New repository. Update this file as the stack, structure and commands are decide
 - Before opening a PR, run `/code-review` and `/security-review`.
 
 ## Installed plugins (see .claude/settings.json)
-- Review & quality: code-review, pr-review-toolkit, code-simplifier
-- Security: claude-security, security-guidance (warns on risky edits)
-- Workflow: feature-dev, commit-commands, hookify, claude-code-setup, claude-md-management
-- UI: frontend-design
+Kept lean so sessions start fast; each plugin is fetched and loaded on every new cloud session.
+- Review & quality: pr-review-toolkit (built-in `/code-review` and `/simplify` cover the rest)
+- Security: claude-security, security-guidance (warns on risky edits); built-in `/security-review`
+- Workflow: feature-dev, commit-commands
+- Removed for startup speed: code-review, code-simplifier (duplicate built-ins), hookify, claude-code-setup,
+  claude-md-management, frontend-design. Re-add one in `enabledPlugins` when it is needed.
 
 ## Commands
 <!-- build / test / lint / run commands go here -->
